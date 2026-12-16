@@ -1,10 +1,10 @@
 # Security
 
-The Ollama maintainer team takes security seriously and will actively work to resolve security issues.
+The brucelee070195 maintainer team takes security seriously and will actively work to resolve security issues.
 
 ## Reporting a vulnerability
 
-If you discover a security vulnerability, please do not open a public issue. Instead, please report it by emailing hello@ollama.com. We ask that you give us sufficient time to investigate and address the vulnerability before disclosing it publicly.
+If you discover a security vulnerability, please do not open a public issue. Instead, please report it by emailing hello@brucelee070195.com. We ask that you give us sufficient time to investigate and address the vulnerability before disclosing it publicly.
 
 Please include the following details in your report:
 - A description of the vulnerability
@@ -14,12 +14,12 @@ Please include the following details in your report:
 
 ## Security best practices
 
-While the maintainer team does their best to secure Ollama, users are encouraged to implement their own security best practices, such as:
+While the maintainer team does their best to secure brucelee070195, users are encouraged to implement their own security best practices, such as:
 
-- Regularly updating to the latest version of Ollama
-- Securing access to hosted instances of Ollama
+- Regularly updating to the latest version of brucelee070195
+- Securing access to hosted instances of brucelee070195
 - Monitoring systems for unusual activity
 
 ## Contact
 
-For any other questions or concerns related to security, please contact us at hello@ollama.com
+For any other questions or concerns related to security, please contact us at hello@brucelee070195.com
