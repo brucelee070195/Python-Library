@@ -1,4 +1,4 @@
-# Ollama Python Library
+# BruceLee Python Library
 
 The Ollama Python library provides the easiest way to integrate Python 3.10+ projects with [Ollama](https://github.com/ollama/ollama).
 
