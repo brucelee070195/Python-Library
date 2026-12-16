@@ -319,3 +319,5 @@ except brucelee070195.ResponseError as e:
   if e.status_code == 404:
     brucelee070195.pull(model)
 ```
+Discord
+[Connect with me on Discord](https://discord.com/users/bruce00874_33956)
